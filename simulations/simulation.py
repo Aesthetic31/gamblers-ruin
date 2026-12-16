@@ -1,6 +1,7 @@
 import numpy as np
 import random as rd
 import matplotlib.pyplot as plt
+
 def simulate_round(p):
     U = rd.random()
     return U<p 
@@ -23,14 +24,14 @@ def simulate_game(i,N,p):
     return games,gambler==0
 
 def monte_carlo(i,N,p,M):
-    bankrupcy = 0
+    bankruptcy = 0
     games = []
     for _ in range(M):
         game,bankrupt = simulate_game(i,N,p)
         games.append(game)
-        if(bankrupt): bankrupcy+=1
+        if(bankrupt): bankruptcy+=1
 
-    ruin = bankrupcy/M
+    ruin = bankruptcy/M
 
     return ruin,games
 
