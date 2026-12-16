@@ -13,5 +13,5 @@ Problem:
 
 We investigate:
 
-(i) The Probablity of eventual bankruptcy of the gambler.
+(i) The Probability of eventual bankruptcy of the gambler.
 (ii) Expected number of games played before bankruptcy.
